@@ -1,0 +1,5 @@
+{
+  "name": "Apple Style Pomodoro & Focus Portal",
+  "description": "A sophisticated Pomodoro application with focus tracking, goal setting, post-session ratings, and a simulated browser-based 'lock' mode with whitelist support.",
+  "requestFramePermissions": []
+}
